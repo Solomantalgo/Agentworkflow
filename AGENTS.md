@@ -1,6 +1,8 @@
 # Solomantalgo agent entry point
 
-**Shared workflow location:** `C:\Solomon\Projects\AgentWorkflow`. The GitHub repository is `https://github.com/Solomantalgo/Agentworkflow.git`. Agents may commit and push changes to this workflow repository when they update these instructions. Check the diff and repository state first. If no `origin` remote is configured, push to the explicit repository URL. For a client repository, use that client's own remote and scope.
+**Shared workflow location:** `C:\Solomon\Projects\AgentWorkflow`. The GitHub repository is `https://github.com/Solomantalgo/Agentworkflow.git`. After an explicitly requested workflow edit, the agent commits and pushes its scoped changes. Check repository state and the diff first. If no `origin` remote is configured, push to the explicit repository URL. For a client repository, use that client's own remote and scope.
+
+When the owner explicitly asks to update the shared workflow, the planning agent is authorized to edit the relevant shared instruction files. Keep edits limited to the requested workflow behavior, check the repository state and diff first, reread the saved changes, then commit and push those changes. Do not ask the owner to repeat approval for the requested edit. In the completion update, identify yourself as the agent who made the edit and list the exact shared files you changed, so the workflow's main editor can distinguish agent-authored updates from other edits. If commit or push fails, report the exact failure and leave the local changes intact.
 
 For any Solomantalgo client website or web system task, read these files before proposing or building anything:
 

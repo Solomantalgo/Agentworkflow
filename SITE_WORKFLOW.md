@@ -94,7 +94,9 @@ The planning agent answers builder questions from the plan or existing evidence.
 
 ## Stage 6 — Reuse learning
 
-After approval, record useful visual and interaction ideas in `DESIGN_LIBRARY.md`: what problem the pattern solved, where it worked, constraints, and how to adapt it. Do not save a whole client site as a default template for unrelated businesses. Record owner feedback such as “too generic” with the exact visual cause and preferred alternative.
+The planner actively notices reusable visual and interaction patterns during discovery, design, implementation, and review. When a pattern appears useful, tell the owner promptly with a concise explanation of the problem it solves, where it was observed or tried, its constraints, and how it might adapt elsewhere. Do not wait for the project to finish if the owner notices its value earlier or a trial already demonstrates it.
+
+Save the pattern to the shared `DESIGN_LIBRARY.md` only after the owner explicitly approves it. The approval may be given as soon as the pattern is identified or after a trial. Record the originating project and industry, problem solved, visual/interaction idea, constraints, what was tested or observed, owner approval, and adaptation guidance. If the owner declines or has not approved it, do not add it to the library. Never save client-specific branding, facts, or a whole site as a reusable default. Record owner feedback such as “too generic” with the exact visual cause and preferred alternative.
 
 ## Planner's chat prompt pattern
 
