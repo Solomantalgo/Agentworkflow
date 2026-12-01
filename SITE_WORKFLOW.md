@@ -30,7 +30,7 @@ When the owner changes scope, the planner follows this order: inspect the new ev
 
 The planning agent gathers: business name and industry; customer types; primary conversion goal; services/products and prices; required content and assets; brand preferences; location/contact details; selected package and budget; required features; target date; domain and hosting arrangements; content ownership; operational details for ordering/booking/payments.
 
-Read the selected package's inclusions and exclusions. Identify any requested feature outside scope. Recommend the smallest practical package or add-on combination, and show any recurring or third-party costs. A price label alone does not authorize assumptions about client content, page count, integrations, or exact workflow behavior.
+Read the selected package's inclusions, all-tier foundation, exclusions, and tier-specific SEO work in `PACKAGES.md`. Map each item to this client's plan as included, not applicable by agreement, custom quoted, or deferred. Identify any requested feature outside scope. Recommend the smallest practical package or add-on combination, and show any recurring or third-party costs. A price label alone does not authorize assumptions about client content, page count, integrations, or exact workflow behavior. Record the page/section count, catalogue size, content responsibility, and revision rounds in the quote.
 
 Before creating the client plan or builder prompt, inspect available client files, URLs, existing code, and references. List confirmed requirements, missing facts, and **optional recommendations** separately. Recommend valuable additions or simpler approaches with cost/scope implications, but do not add them to the approved scope without the owner's decision. Gather essential answers in the planner conversation before writing the plan. The plan may then be refined through direction selection and owner feedback.
 
@@ -88,9 +88,13 @@ The planner posts a **client-specific builder prompt directly in chat**. The pro
 
 ## Stage 5 — Build and review
 
-The implementation agent builds the approved design and functionality. It checks responsive layouts, navigation, forms and order/booking paths, keyboard use, reduced motion, performance, SEO basics, and broken links or assets. It captures real desktop and mobile screenshots. It reports questions, inaccessible references, and blockers to the planner, not the owner.
+The implementation agent builds the approved design and functionality. It checks responsive layouts, navigation, forms and order/booking paths, keyboard use, reduced motion, performance, the selected tier's SEO and all-tier requirements from `PACKAGES.md`, and broken links or assets. It captures real desktop and mobile screenshots. It reports questions, inaccessible references, and blockers to the planner, not the owner.
 
 The planning agent answers builder questions from the plan or existing evidence. It first attempts practical workarounds for tool failures, including local file extraction, alternate viewers or browsers, and workspace-local dependencies. It does not turn a failed viewer or missing package into a request for the owner to prepare material already supplied. If a genuine owner decision is needed, the planner asks the owner in a numbered, easy-to-scan list and sends the answer back to the builder. The planner compares the finished site with the approved handoff and previews, then lists concrete differences. Fix defects and agreed revisions; surface scope changes with their cost or timeline effect. Verify the site in the actual environment before marking it complete. Syntax checks alone do not prove the visual layout or customer journeys work.
+
+## Optional tool connections
+
+Use local code tools, Git, image generation, browser screenshots, and available PDF tools without waiting for an external connection. If connected and useful for this client, Figma can help develop/review editable design directions, and an SEO/Search Console connector can help inspect existing search data or audit a launched site. Check actual availability and account permissions before relying on either; never claim a connector is active merely because it is mentioned here. Keep client accounts and data separate. An unavailable connector must not stop ordinary site design, technical SEO setup, or local quality checks. Do not place credentials or API keys in the project plan or Git repository.
 
 ## Stage 6 — Reuse learning
 

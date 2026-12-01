@@ -21,13 +21,28 @@
 ## 2. Scope and costs
 
 - Included package features:
+- All-tier website quality and SEO work from `PACKAGES.md`:
+- Tier-specific SEO work:
 - Custom additions and quoted cost:
 - Explicit exclusions:
+- Page/section count, catalogue size, and revision rounds agreed for this quote:
 - Domain: separate; owner/client arrangement:
 - Hosting: arrangement and recurring cost:
 - Third-party costs:
 - Two-month routine content update period and subsequent plan, if selected:
 - Other commercial terms confirmed for this project:
+
+### Package reconciliation
+
+| Package deliverable | Included / not applicable by agreement / custom quoted / deferred | How it will work for this client | Evidence or decision |
+| --- | --- | --- | --- |
+| | | | |
+
+### Optional Solomantalgo design credit
+
+- Client agreed to a visible, low-key credit? Yes / No / Not discussed
+- Placement and wording, if agreed:
+- Link qualification (`sponsored` or `nofollow`) when it is part of paid or contractual exchange:
 
 ## 3. Inputs and open questions
 
@@ -168,5 +183,7 @@ For a new site or requested redesign, record **each of at least three directions
 - Mobile screenshots:
 - Functional checks:
 - Accessibility, motion, performance, and SEO checks:
+- Selected tier and all-tier package requirements checked against implementation:
+- Search Console connection/indexability check status, if access was granted:
 - Differences from approved direction and resolution:
 - Final owner approval/date:
