@@ -1,0 +1,35 @@
+# Client website browser automation
+
+This policy applies to browser interaction for Solomantalgo client websites: visual inspection, form and flow testing, screenshots, console/network checks, and browser-based debugging. It also applies to demo previews. It does not replace CLI work, file inspection, image generation, or read-only web research tools that do not control the owner's desktop.
+
+## Dedicated browser
+
+- **Browser:** Google Chrome, dedicated `Chrome-Customer-Debug` profile.
+- **CDP endpoint:** `http://127.0.0.1:9222`.
+- **Profile directory:** `%LOCALAPPDATA%\Chrome-Customer-Debug`.
+- **Default method:** Playwright connected to the already-running Chrome over CDP. Prefer a Playwright MCP tool only when it is configured to use **this exact endpoint and profile**. Otherwise use `chromium.connectOverCDP('http://127.0.0.1:9222')` from the project or a small local script.
+
+Before connecting, check that the endpoint responds and, where possible, that the Chrome process on port 9222 uses the dedicated profile. Do not assume any reachable CDP endpoint is the right browser. Connect to its existing default context; if the installed Playwright version supports `noDefaults: true`, use it to avoid changing settings in that context. Do not launch Chrome, create a new profile, or create an isolated browser context for this work. Do not use `chromium.launch()`, `launchPersistentContext()`, or `browser.newPage()` as a substitute for the dedicated session. A new task tab may be made with `browser.contexts()[0].newPage()` when needed.
+
+## Protect the owner's session
+
+- Inspect existing tabs by title and URL to find a tab already created for this task. Reuse that task tab if practical; otherwise open one new tab in the dedicated context. Do not navigate, click, or change unrelated tabs or an active owner workflow.
+- Keep browser actions within the task tab. Do not use Windows desktop Computer Use, mouse/keyboard automation, or foreground window control for website testing and form filling. The dedicated browser may remain visible, but automation should not take over the owner's desktop.
+- Never close the Chrome process or its default context. Never close a tab that existed before the task. Close only a tab created by this task if cleanup is appropriate; leave the browser and other tabs open.
+- Preserve cookies, cache, local storage, session storage, and sign-ins. Do not read or print credentials, cookies, tokens, or session data. Do not write them to screenshots, logs, reports, or the repository.
+- Use test data for forms. Do not submit a live form, order, payment, or message that creates an external effect unless that action is part of the owner's authorized test. Do not overwrite customer data.
+- Change viewport or device emulation only on the task tab, and restore its original size when reusing a pre-existing task tab. Do not change settings for the entire browser context.
+
+## Testing sequence
+
+1. Connect to Customer Chrome and identify the task tab or create one in the existing context.
+2. Navigate only that tab to the local or deployed client site.
+3. Check the requested customer journey, console errors, failed requests, and visible layout as relevant.
+4. Test desktop and mobile viewport sizes on that tab and save useful screenshots in the client project.
+5. Report reproducible findings, files or routes affected, and checks completed. Leave Chrome and unrelated tabs untouched.
+
+If the endpoint is unavailable or the profile cannot be verified, continue non-browser checks and report that browser verification remains incomplete. Ask the owner to restore the dedicated session or explicitly authorize another browser environment. Do not silently launch a different Chrome, profile, headless browser, or desktop automation. Puppeteer is an exception only when an existing project requires it or Playwright cannot reasonably perform the task, and it must connect to the **same** CDP session.
+
+Playwright's `connectOverCDP()` uses the default context of the existing Chromium browser. Its connection has some limitations compared with a Playwright-launched browser. If a particular test cannot be done through CDP, report that specific limitation and use non-browser checks while the owner decides whether an alternate browser is acceptable.
+
+References: [Playwright `connectOverCDP`](https://playwright.dev/docs/api/class-browsertype#browser-type-connect-over-cdp) and [Chrome's remote-debugging profile guidance](https://developer.chrome.com/blog/remote-debugging-port).

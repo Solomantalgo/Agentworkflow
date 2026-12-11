@@ -72,6 +72,7 @@ For each direction, attach or link an **actual desktop image and mobile image**.
 - Plan and all reference paths saved and read back?
 - Builder prompt posted **in planner chat** on [date]:
 - Builder dispatched by planner or work continued in same session:
+- Browser environment: Customer Chrome at `http://127.0.0.1:9222` per `BROWSER_AUTOMATION.md`; note any unavailable checks:
 - First rendered desktop/mobile screenshot paths:
 - Specific owner feedback and revisions made:
 - Final desktop/mobile screenshot paths:

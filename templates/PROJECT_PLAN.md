@@ -179,6 +179,7 @@ For a new site or requested redesign, record **each of at least three directions
 
 ## 9. Build review
 
+- Browser environment: Customer Chrome at `http://127.0.0.1:9222` per `BROWSER_AUTOMATION.md`; note any unavailable checks:
 - Desktop screenshots:
 - Mobile screenshots:
 - Functional checks:
