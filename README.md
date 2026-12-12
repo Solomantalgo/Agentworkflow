@@ -9,3 +9,4 @@ The planning agent is the owner's sole contact. It posts a client-specific build
 Client site browser testing uses the dedicated [Customer Chrome session](BROWSER_AUTOMATION.md) through Playwright/CDP so agents do not take over the owner's Windows desktop.
 
 Follow the [documentation rule](DOCUMENTATION_RULE.md) for client project decisions, significant tool use, deployment procedures, and verified troubleshooting. Shared lessons live under `tools/`; the [Home Finds cPanel case study](tools/deployment/cpanel/HOMEFINDS-CPANEL-DEPLOYMENT.md) records one historical deployment, while its client repository holds the current runbook.
+The [Dema cPanel case study](tools/deployment/cpanel/DEMA-CPANEL-DEPLOYMENT.md) records a separate static-site and PHP/FTPS incident; Dema's client repository remains the source for its current deployment state.
