@@ -187,4 +187,11 @@ For a new site or requested redesign, record **each of at least three directions
 - Selected tier and all-tier package requirements checked against implementation:
 - Search Console connection/indexability check status, if access was granted:
 - Differences from approved direction and resolution:
+
+## 10. Documentation and handover
+
+- Client plan and operational documentation paths updated (design, content/assets, features, integrations/tools, data, QA, SEO, deployment/recovery, maintenance as applicable):
+- Areas not applicable or still unverified, with reason:
+- Reusable lesson added to or updated under `AgentWorkflow/tools/<topic>/`, if applicable (path or reason none):
+- Saved files and cross references reread by planner:
 - Final owner approval/date:

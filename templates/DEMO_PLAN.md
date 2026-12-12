@@ -79,6 +79,10 @@ For each direction, attach or link an **actual desktop image and mobile image**.
 - Checked common phone and desktop widths, overflow, interactions, contrast, asset loading, and truthful content:
 - If published: title, social preview, and indexability checked:
 - Known demo limitations explained to the owner/client:
+- Client documentation updated for applicable design, content/assets, interactions, QA, SEO/indexing, and publishing decisions (paths):
+- Demo-only features and unverified production work recorded:
+- Reusable lesson added to or updated under `AgentWorkflow/tools/<topic>/`, if applicable (path or reason none):
+- Saved files and cross references reread by planner:
 - Final owner review/date:
 
 ## 7. If the demo becomes a full project
