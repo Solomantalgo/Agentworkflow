@@ -7,3 +7,5 @@ Start a new client planning agent with [CLIENT_PLANNER_PROMPT.md](templates/CLIE
 The planning agent is the owner's sole contact. It posts a client-specific builder prompt in chat, manages the builder, and keeps plans, decisions, and asset locations in the client project's Markdown plan. Shared workflow changes can be committed and pushed to `https://github.com/Solomantalgo/Agentworkflow.git`.
 
 Client site browser testing uses the dedicated [Customer Chrome session](BROWSER_AUTOMATION.md) through Playwright/CDP so agents do not take over the owner's Windows desktop.
+
+Follow the [documentation rule](DOCUMENTATION_RULE.md) for client project decisions, significant tool use, deployment procedures, and verified troubleshooting. Shared lessons live under `tools/`; the [Home Finds cPanel case study](tools/deployment/cpanel/HOMEFINDS-CPANEL-DEPLOYMENT.md) records one historical deployment, while its client repository holds the current runbook.
